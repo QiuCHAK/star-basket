@@ -1,0 +1,57 @@
+{
+  "appid": "touristappid",
+  "compileType": "game",
+  "condition": {},
+  "description": "星星篮子 - 微信小游戏",
+  "editorSetting": {
+    "tabIndent": "insertSpaces",
+    "tabSize": 2
+  },
+  "libVersion": "3.0.0",
+  "packOptions": {
+    "ignore": []
+  },
+  "projectname": "星星篮子",
+  "setting": {
+    "autoAudits": false,
+    "babelSetting": {
+      "disablePlugins": [],
+      "ignore": [],
+      "outputPath": ""
+    },
+    "checkInvalidKey": true,
+    "checkSiteMap": true,
+    "compileHotReLoad": false,
+    "compileWorklet": false,
+    "condition": false,
+    "coverView": true,
+    "disableUseStrict": false,
+    "enableEngineNative": false,
+    "enhance": true,
+    "es6": true,
+    "ignoreUploadUnusedFiles": true,
+    "lazyloadPlaceholderEnable": false,
+    "localPlugins": false,
+    "minified": false,
+    "minifyWXML": true,
+    "minifyWXSS": true,
+    "newFeature": false,
+    "nodeModules": false,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "postcss": false,
+    "preloadBackgroundData": false,
+    "scopeDataCheck": false,
+    "showES6CompileOption": false,
+    "showShadowRootInWxmlPanel": true,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": true,
+    "urlCheck": false,
+    "useApiHook": true,
+    "useApiHostProcess": true,
+    "useCompilerPlugins": false,
+    "useIsolateContext": true,
+    "useMultiFrameRuntime": true,
+    "userConfirmedBundleSwitch": false
+  }
+}
